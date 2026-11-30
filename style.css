@@ -51,10 +51,13 @@ header{
     display: flex;
     justify-content: center;
     align-items: center;
+
+    grid-template-columns: 1fr 1fr;
 }
 #svg5183 {
     width: 400px;
     height: auto;
+    padding-right: 25px;
 }
 
 path {
@@ -105,7 +108,7 @@ input[aria-invalid="true"] {
 }
 
 .county-preview {
-    width: 250px;
+    width: 400px;
     text-align: center;
 }
 
@@ -123,4 +126,8 @@ input[aria-invalid="true"] {
     #svg-holder { flex-direction: column; }
     #svg5183 { width: min(400px, 100%); }
     #controls { max-width: 100%; padding: 1rem; box-sizing: border-box; }
+}
+
+#body {
+    color: red;
 }
