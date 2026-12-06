@@ -11,3 +11,4 @@
 **limitations:**
 
 **Group's designated contact person for course:** Alexia Doan: a9doan@ucsd.edu
+\t Note: Some people's roles were only code and some were only to find sources + progress reports! This is intentional, everyone did their parts!
