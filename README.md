@@ -1,4 +1,4 @@
-**Link:** https://mohamed-adem.github.io/cse194-project/main\-page.html
+**Link:** [https://mohamed-adem.github.io/cse194-project/main-page.html](https://mohamed-adem.github.io/cse194-project/main-page.html)
 
 **Set-up:** Simply open the link to view our data viewer. You can change the years and map measure to look at the specific data for each county.
 
