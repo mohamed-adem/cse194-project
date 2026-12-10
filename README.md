@@ -15,5 +15,5 @@
 **Group's designated contact person for course:** Alexia Doan: a9doan@ucsd.edu
 > Note: Some people's roles were only code and some were only to find sources + progress reports! This is intentional, everyone did their parts!
 
-**AI Disclosure:** AI Disclosure: AI was used to assist in coding both for frontend and backend work.
+**AI Disclosure:** AI was used to assist in coding for both frontend and backend work.
 > Link to one conversation: https://drive.google.com/file/d/1YtZuM32a83P8qzvkUI54irzts-revUg_/view?usp=sharing
