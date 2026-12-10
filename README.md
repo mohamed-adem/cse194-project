@@ -1,6 +1,8 @@
 **Link:** [https://mohamed-adem.github.io/cse194-project/main-page.html](https://mohamed-adem.github.io/cse194-project/main-page.html)
 
-**Set-up:** Simply open the link to view our data viewer. You can change the years and map measure to look at the specific data for each county.
+**Set-up (user):** Simply open the link to view our data viewer. You can change the years and map measure to look at the specific data for each county.
+
+**Set-up (developer):** Open the code via Visual Studio Code or any other terminal. Download a pluggin that allows you to open live servers then open the live server for the Main-Page.html
 
 **Live demo:** https://drive.google.com/file/d/1AYPfjkzHusvg_e00IL3XN3nUbBAXDMDn/view
 
@@ -12,3 +14,6 @@
 
 **Group's designated contact person for course:** Alexia Doan: a9doan@ucsd.edu
 > Note: Some people's roles were only code and some were only to find sources + progress reports! This is intentional, everyone did their parts!
+
+**AI Disclosure:** AI Disclosure: AI was used to assist in coding both for frontend and backend work.
+> Link to one conversation: https://drive.google.com/file/d/1YtZuM32a83P8qzvkUI54irzts-revUg_/view?usp=sharing
