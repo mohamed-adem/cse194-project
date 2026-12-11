@@ -2,7 +2,7 @@
 
 **Set-up (user):** Simply open the link to view our data viewer. You can change the years and map measure to look at the specific data for each county.
 
-**Set-up (developer):** Open the code via Visual Studio Code or any other terminal. Download a pluggin that allows you to open live servers then open the live server for the Main-Page.html
+**Set-up (developer):** Open the code via Visual Studio Code. Download an extension called "Live Server" by Ritwick Dey. Right click on the "main-page.html" file and click "Open with Live Server" in order to open the html file on a browser. 
 
 **Live demo:** https://drive.google.com/file/d/1AYPfjkzHusvg_e00IL3XN3nUbBAXDMDn/view
 
