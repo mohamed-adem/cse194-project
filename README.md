@@ -8,12 +8,12 @@
 
 **Resources:** Resources are listed inside the website under the tab "credits". You can find this tab at the header of the website.
 
-**Maintenance:** Website last updated as 12/3/26. Please contact luhernandez@ucsd.edu for more information. 
+**Maintenance:** Website last updated as 12/3/26. Yearly data needs to be displayed by the original developers. Please contact luhernandez@ucsd.edu for more information. 
 
 **Limitations:** Data is only available from 2000-2024. Some counties also do not have recorded data and are grey on the map. HPI and average income changes can correlate but please do not deduce it as causation (HPI to average income changes and vice versa). 
 
 **Group's designated contact person for course:** Alexia Doan: a9doan@ucsd.edu
 > Note: Some people's roles were only code and some were only to find sources + progress reports! This is intentional, everyone did their parts!
 
-**AI Disclosure:** AI was used to assist in coding for both frontend and backend work.
+**AI Disclosure:** AI was used to assist in coding for both frontend and backend work. AI was also used to help write the project description.
 > Link to one conversation: https://drive.google.com/file/d/1YtZuM32a83P8qzvkUI54irzts-revUg_/view?usp=sharing
